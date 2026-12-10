@@ -1,0 +1,11 @@
+config.json
+config.local.json
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+events_*.csv*
+*.pcap
+*.pcapng
+*.jsonl

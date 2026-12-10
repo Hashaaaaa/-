@@ -1,0 +1,122 @@
+{
+  "web_host": "web.bak",
+  "web_ip": "192.168.50.2",
+  "web_port": 443,
+  "dns_server": "192.168.50.3",
+  "dns_port": 53,
+  "dns_names": [
+    "web.bak"
+  ],
+  "dns_external": [
+    "google.com",
+    "microsoft.com",
+    "wikipedia.org",
+    "github.com"
+  ],
+  "juice_user": "",
+  "juice_pass": "CHANGE_ME",
+  "external_sites": [
+    "www.wikipedia.org",
+    "www.microsoft.com",
+    "github.com",
+    "www.python.org",
+    "stackoverflow.com",
+    "www.cloudflare.com",
+    "www.mozilla.org",
+    "ubuntu.com",
+    "www.kernel.org",
+    "archive.org",
+    "www.bbc.com",
+    "www.cisco.com",
+    "www.num.edu.mn",
+    "www.ikon.mn",
+    "www.gogo.mn",
+    "news.mn"
+  ],
+  "mail_enabled": false,
+  "mail_host": "192.168.50.4",
+  "smtp_port": 587,
+  "imap_port": 993,
+  "smtp_starttls": true,
+  "imap_ssl": true,
+  "mail_user": "CHANGE_ME",
+  "mail_pass": "CHANGE_ME",
+  "mail_to": "CHANGE_ME",
+  "mail_accounts": {
+    "user": {
+      "user": "user1@bak",
+      "pass": "CHANGE_ME",
+      "to": "victim1@bak"
+    },
+    "victim": {
+      "user": "victim1@bak",
+      "pass": "CHANGE_ME",
+      "to": "user1@bak"
+    }
+  },
+  "linux_targets": [
+    {
+      "name": "ubuntu-dmz",
+      "host": "192.168.50.10",
+      "port": 22,
+      "user": "dmz",
+      "pass": "CHANGE_ME"
+    }
+  ],
+  "net_devices": [
+    {
+      "name": "asa",
+      "type": "asa",
+      "host": "192.168.10.1",
+      "port": 22,
+      "user": "admin",
+      "pass": "CHANGE_ME",
+      "enable": "CHANGE_ME"
+    },
+    {
+      "name": "switch",
+      "type": "ios",
+      "host": "192.168.10.2",
+      "port": 22,
+      "user": "admin",
+      "pass": "CHANGE_ME",
+      "enable": "CHANGE_ME"
+    }
+  ],
+  "rdp_targets": [
+    {
+      "name": "user-pc",
+      "host": "192.168.20.102",
+      "port": 3389
+    },
+    {
+      "name": "victim-pc",
+      "host": "192.168.30.101",
+      "port": 3389
+    },
+    {
+      "name": "analyzer",
+      "host": "192.168.10.101",
+      "port": 3389
+    }
+  ],
+  "rdp_mode": "handshake",
+  "rdp_cmd": [],
+  "rdp_user": "",
+  "rdp_pass": "",
+  "grafana_host": "192.168.10.101",
+  "grafana_port": 3000,
+  "grafana_https": false,
+  "ping_enabled": false,
+  "ping_targets": [
+    "192.168.50.2",
+    "192.168.50.3",
+    "192.168.50.10"
+  ],
+  "ntp_server": "",
+  "profile_by_subnet": {
+    "192.168.10.10": "admin",
+    "192.168.20.102": "user",
+    "192.168.30.101": "victim"
+  }
+}
